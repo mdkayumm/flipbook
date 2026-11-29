@@ -28,6 +28,12 @@ Start with the `README.md` inside the language folder you want, then read its `S
 
 রোমান্টিক কার্টুন ভিডিও থেকে কাগজে ছাপা ফ্লিপবুক বানানোর পুরো পদ্ধতি। বাংলা সংস্করণ `bn/` ফোল্ডারে, ইংরেজি সংস্করণ `en/` ফোল্ডারে।
 
+## Example
+
+The finished version 6 sample is described in `en/examples/final-version.md` and `bn/examples/final-version.md`. Its original files are in this Drive folder, which anyone with the link can view.
+
+[Drive folder](https://drive.google.com/drive/folders/1KzMvD3jZZ3KMVIYUtS7kyUSaWl0jxabr)
+
 ## Rights
 
 All rights reserved to the owner. No license is granted by this repository.

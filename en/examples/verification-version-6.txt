@@ -1,0 +1,9 @@
+Pages: 152 — correct.
+Motion frames: 120, the rest repeats the last frame.
+Numbers 1 to 152: no gaps or duplicates.
+Sheet formula on every sheet: matches.
+Last 30 frames completely still: yes.
+Sharpness — minimum 1155.1, average 2145.1 (remake the video if lower).
+Edge figures (last frame): {'right': 0.0, 'left': 0.012, 'top': 0.356, 'bottom': 0.785}
+Reverse switch: off.
+Spelling: the message was placed exactly as given, spelling was not changed separately.
